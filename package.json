@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "framer-motion": "^12.23.12",
-    "next": "latest",
+    "next": "15.5.8",
     "nodemailer": "^7.0.5",
     "nprogress": "^0.2.0",
     "react": "latest",
